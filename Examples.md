@@ -9,6 +9,7 @@ using YiJingFramework.Core;
 
 using YiJingFramework.Painting.Deriving;
 using YiJingFramework.Painting.Deriving.Derivations;
+using YiJingFramework.Painting.Deriving.Comparers;
 using YiJingFramework.Painting.Deriving.Extensions;
 ```
 
