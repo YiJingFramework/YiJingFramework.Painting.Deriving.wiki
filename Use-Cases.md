@@ -31,8 +31,9 @@ Console.WriteLine();
 
 derivation = new FunctionDerivation((painting) =>
 {
-    return new Painting(painting.Select((_, _) => LineAttribute.Yang));
+    return new Painting(painting.Select((_, _) => YinYang.Yang));
 });
+// This derivation will turn all the lines to yang lines.
 Console.WriteLine($"110000 -f> {derivation.Derive(painting)}");
 Console.WriteLine();
 // Output: 110000 -f> 111111
@@ -43,7 +44,7 @@ Console.WriteLine();
 // Output: 110000 -o2> 100000
 
 Console.WriteLine($"110000 -o2> " +
-    $"{painting.ApplyDerivation((_) => new Painting(LineAttribute.Yang))}");
+    $"{painting.ApplyDerivation((_) => new Painting(YinYang.Yang))}");
 Console.WriteLine();
 // Output: 110000 -o2> 1
 ```
